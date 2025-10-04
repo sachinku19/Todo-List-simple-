@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0a0525;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.todo-container {
+  background: rgb(18, 26, 48);
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+  
+}
+.todo-container h1{
+    color: aqua;
+}
+
+input[type="text"] {
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  padding: 10px;
+  cursor: pointer;
+  background-color: rgb(5, 118, 52);
+  text-align: center;
+  color: aliceblue;
+  border-radius: 5px;
+  border: navajowhite;
+  font-size: 20px;
+  transition: color 0.2s ease-in;
+}
+
+.btn:hover
+{
+   background-color: #e9e9e9;
+   color: #0a0525;
+   
+
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background: #e9e9e9;
+  padding: 10px;
+  margin: 5px 0;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.done {
+  text-decoration: line-through;
+  color: rgb(128, 128, 128);
+}
+
+li button {
+  background: rgb(158, 10, 10);
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 5px;
+  border-radius:5px;
+  cursor: pointer;
+}
